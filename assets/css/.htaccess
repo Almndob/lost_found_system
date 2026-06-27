@@ -1,0 +1,7 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^style\.css$ style.php [L]
+</IfModule>
+<Files style.php>
+    ForceType application/x-httpd-php
+</Files>
